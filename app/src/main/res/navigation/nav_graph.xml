@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/transactionsFragment">
+
+    <fragment
+        android:id="@+id/transactionsFragment"
+        android:name="com.example.financetracker.ui.fragment.TransactionsFragment"
+        android:label="Transactions">
+        <action
+            android:id="@+id/action_transactions_to_add"
+            app:destination="@id/addTransactionFragment" />
+        <action
+            android:id="@+id/action_transactions_to_details"
+            app:destination="@id/transactionDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addTransactionFragment"
+        android:name="com.example.financetracker.ui.fragment.AddTransactionFragment"
+        android:label="Add Transaction" />
+
+    <fragment
+        android:id="@+id/transactionDetailsFragment"
+        android:name="com.example.financetracker.ui.fragment.TransactionDetailsFragment"
+        android:label="Transaction Details">
+        <argument
+            android:name="transactionId"
+            app:argType="string" />
+    </fragment>
+
+</navigation> 
